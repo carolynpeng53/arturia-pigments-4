@@ -62,3 +62,4 @@ Adopt one habit from day one: map a single macro knob to the parameter you reach
 Arturia and Pigments are trademarks of Arturia. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Feature behaviour may differ between versions, so check the official documentation for specifics.
 
 <!-- m:68151cfcdb -->
+
